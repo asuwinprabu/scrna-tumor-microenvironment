@@ -167,7 +167,7 @@ scrna-tumor-microenvironment/
 MS Bioinformatics | Northeastern University
 
 - 📧 rajaganesh.a@northeastern.edu
-- 💼 [LinkedIn]([https://linkedin.com/in/YOUR_LINKEDIN](https://www.linkedin.com/in/asuwin-prabu-raja-ganesh-78b2381b1)
+- 💼 [LinkedIn]([https://linkedin.com/in/YOUR_LINKEDIN](https://www.linkedin.com/in/asuwin-prabu-raja-ganesh-78b2381b1))
 - 🐙 [GitHub](https://github.com/asuwinprabu)
 
 ---
