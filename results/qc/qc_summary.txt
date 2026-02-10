@@ -1,0 +1,23 @@
+=== scRNA-seq QC Summary ===
+
+Dataset: Wu et al. 2021 Breast Cancer Atlas
+Initial cells: 100,064
+Final cells: 93,369
+Genes analyzed: 2,000 (highly variable)
+
+Filters applied:
+  - Min genes per cell: 200
+  - Min counts per cell: 1000
+  - Max MT%: 20%
+  - Min cells per gene: 3
+
+Cell types in dataset:
+  - T-cells: 32,194
+  - Cancer Epithelial: 24,163
+  - Myeloid: 8,993
+  - Endothelial: 6,945
+  - CAFs: 5,919
+  - PVL: 4,712
+  - Normal Epithelial: 4,258
+  - Plasmablasts: 3,322
+  - B-cells: 2,863

@@ -1,0 +1,18 @@
+# Data files
+data/*.h5ad
+data/raw/
+*.tar.gz
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Results data (keep PDFs and summaries)
+results/**/*.csv
+!results/**/*.pdf
+!results/**/*.txt
+
+# Environment
+.conda/
+*.egg-info/

@@ -1,0 +1,50 @@
+=== Clustering Summary ===
+
+Cells: 93,369
+Genes: 2,000
+PCs used: 30
+Neighbors: 15
+Resolution: 0.5
+Clusters found: 29
+
+Cluster distribution:
+  Cluster 0: 9,743 (10.4%)
+  Cluster 1: 7,680 (8.2%)
+  Cluster 2: 6,937 (7.4%)
+  Cluster 3: 6,512 (7.0%)
+  Cluster 4: 5,754 (6.2%)
+  Cluster 5: 4,864 (5.2%)
+  Cluster 6: 4,032 (4.3%)
+  Cluster 7: 4,015 (4.3%)
+  Cluster 8: 3,931 (4.2%)
+  Cluster 9: 3,796 (4.1%)
+  Cluster 10: 3,443 (3.7%)
+  Cluster 11: 3,385 (3.6%)
+  Cluster 12: 2,836 (3.0%)
+  Cluster 13: 2,541 (2.7%)
+  Cluster 14: 2,482 (2.7%)
+  Cluster 15: 2,397 (2.6%)
+  Cluster 16: 2,319 (2.5%)
+  Cluster 17: 2,279 (2.4%)
+  Cluster 18: 2,186 (2.3%)
+  Cluster 19: 2,085 (2.2%)
+  Cluster 20: 1,958 (2.1%)
+  Cluster 21: 1,780 (1.9%)
+  Cluster 22: 1,164 (1.2%)
+  Cluster 23: 1,057 (1.1%)
+  Cluster 24: 1,054 (1.1%)
+  Cluster 25: 1,033 (1.1%)
+  Cluster 26: 989 (1.1%)
+  Cluster 27: 806 (0.9%)
+  Cluster 28: 311 (0.3%)
+
+Cell types in dataset:
+  T-cells: 32,194 (34.5%)
+  Cancer Epithelial: 24,163 (25.9%)
+  Myeloid: 8,993 (9.6%)
+  Endothelial: 6,945 (7.4%)
+  CAFs: 5,919 (6.3%)
+  PVL: 4,712 (5.0%)
+  Normal Epithelial: 4,258 (4.6%)
+  Plasmablasts: 3,322 (3.6%)
+  B-cells: 2,863 (3.1%)

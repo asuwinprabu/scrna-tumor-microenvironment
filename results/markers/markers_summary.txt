@@ -1,0 +1,354 @@
+=== Marker Gene Analysis Summary ===
+
+Total marker genes identified: 803,300
+
+Top 10 markers per cluster:
+
+Cluster 0:
+  CCL5: score=129.35, pval=0.00e+00
+  NKG7: score=109.45, pval=0.00e+00
+  CD69: score=103.37, pval=0.00e+00
+  B2M: score=98.72, pval=0.00e+00
+  SRGN: score=97.39, pval=0.00e+00
+  RPS27: score=92.42, pval=0.00e+00
+  TMSB4X: score=91.49, pval=0.00e+00
+  CST7: score=90.83, pval=0.00e+00
+  CCL4: score=89.82, pval=0.00e+00
+  BTG1: score=87.67, pval=0.00e+00
+
+Cluster 1:
+  RPL28: score=112.67, pval=0.00e+00
+  RPL30: score=110.43, pval=0.00e+00
+  RPS12: score=105.18, pval=0.00e+00
+  SARAF: score=102.35, pval=0.00e+00
+  IL7R: score=101.51, pval=0.00e+00
+  RPL32: score=101.39, pval=0.00e+00
+  BTG1: score=99.81, pval=0.00e+00
+  RPL11: score=99.26, pval=0.00e+00
+  RPL13: score=98.84, pval=0.00e+00
+  RPL10: score=98.01, pval=0.00e+00
+
+Cluster 2:
+  RAMP2: score=128.14, pval=0.00e+00
+  SPARCL1: score=122.63, pval=0.00e+00
+  GNG11: score=122.58, pval=0.00e+00
+  PECAM1: score=122.10, pval=0.00e+00
+  PLVAP: score=120.26, pval=0.00e+00
+  ENG: score=119.56, pval=0.00e+00
+  VWF: score=118.79, pval=0.00e+00
+  IFITM3: score=117.82, pval=0.00e+00
+  IGFBP7: score=117.19, pval=0.00e+00
+  A2M: score=115.79, pval=0.00e+00
+
+Cluster 3:
+  HLA-DRA: score=124.76, pval=0.00e+00
+  TYROBP: score=124.42, pval=0.00e+00
+  FCER1G: score=121.87, pval=0.00e+00
+  LYZ: score=121.36, pval=0.00e+00
+  FTL: score=120.62, pval=0.00e+00
+  AIF1: score=119.80, pval=0.00e+00
+  HLA-DPA1: score=118.35, pval=0.00e+00
+  HLA-DPB1: score=117.81, pval=0.00e+00
+  CD74: score=115.47, pval=0.00e+00
+  HLA-DRB1: score=115.28, pval=0.00e+00
+
+Cluster 4:
+  DCN: score=126.15, pval=0.00e+00
+  LUM: score=123.01, pval=0.00e+00
+  COL1A2: score=118.98, pval=0.00e+00
+  C1S: score=117.38, pval=0.00e+00
+  CTSK: score=115.58, pval=0.00e+00
+  COL1A1: score=115.06, pval=0.00e+00
+  COL6A2: score=113.13, pval=0.00e+00
+  COL3A1: score=112.71, pval=0.00e+00
+  SFRP2: score=111.86, pval=0.00e+00
+  COL6A3: score=109.13, pval=0.00e+00
+
+Cluster 5:
+  MYL9: score=110.84, pval=0.00e+00
+  IGFBP7: score=109.53, pval=0.00e+00
+  CALD1: score=109.23, pval=0.00e+00
+  TPM2: score=105.02, pval=0.00e+00
+  TAGLN: score=103.41, pval=0.00e+00
+  ACTA2: score=102.79, pval=0.00e+00
+  SPARCL1: score=100.18, pval=0.00e+00
+  SOD3: score=96.94, pval=0.00e+00
+  CAV1: score=95.94, pval=0.00e+00
+  ADIRF: score=94.94, pval=0.00e+00
+
+Cluster 6:
+  SCGB2A2: score=102.31, pval=0.00e+00
+  S100A1: score=101.77, pval=0.00e+00
+  S100A14: score=101.66, pval=0.00e+00
+  CALML5: score=96.92, pval=0.00e+00
+  TSTD1: score=95.92, pval=0.00e+00
+  PIP: score=95.40, pval=0.00e+00
+  KRT18: score=94.19, pval=0.00e+00
+  CLDN3: score=93.75, pval=0.00e+00
+  PPDPF: score=93.33, pval=0.00e+00
+  KRT19: score=92.83, pval=0.00e+00
+
+Cluster 7:
+  CD24: score=103.86, pval=0.00e+00
+  MUCL1: score=99.94, pval=0.00e+00
+  IDH2: score=99.21, pval=0.00e+00
+  CRIP2: score=95.00, pval=0.00e+00
+  CHCHD2: score=92.01, pval=0.00e+00
+  SERINC2: score=90.54, pval=0.00e+00
+  PKM: score=89.73, pval=0.00e+00
+  SPINT2: score=88.89, pval=0.00e+00
+  P4HB: score=88.57, pval=0.00e+00
+  KRT7: score=88.18, pval=0.00e+00
+
+Cluster 8:
+  B2M: score=74.13, pval=0.00e+00
+  TIGIT: score=71.73, pval=0.00e+00
+  IL32: score=71.56, pval=0.00e+00
+  CD2: score=70.55, pval=0.00e+00
+  RGS1: score=65.44, pval=0.00e+00
+  PTPRC: score=64.65, pval=0.00e+00
+  SRGN: score=64.20, pval=0.00e+00
+  CD3D: score=63.68, pval=0.00e+00
+  DUSP4: score=63.51, pval=0.00e+00
+  CTLA4: score=61.84, pval=0.00e+00
+
+Cluster 9:
+  RPS29: score=96.62, pval=0.00e+00
+  RPS27: score=90.58, pval=0.00e+00
+  MALAT1: score=87.95, pval=0.00e+00
+  RPL26: score=87.52, pval=0.00e+00
+  RPL21: score=85.84, pval=0.00e+00
+  RPL23A: score=85.34, pval=0.00e+00
+  RPL41: score=82.86, pval=0.00e+00
+  CXCR4: score=82.76, pval=0.00e+00
+  RPS20: score=80.03, pval=0.00e+00
+  RPL34: score=79.36, pval=0.00e+00
+
+Cluster 10:
+  SSR4: score=96.45, pval=0.00e+00
+  MZB1: score=94.21, pval=0.00e+00
+  IGHG1: score=84.48, pval=0.00e+00
+  DERL3: score=84.15, pval=0.00e+00
+  JCHAIN: score=77.60, pval=0.00e+00
+  FKBP11: score=77.14, pval=0.00e+00
+  IGKC: score=75.95, pval=0.00e+00
+  SEC11C: score=75.53, pval=0.00e+00
+  IGHG4: score=74.74, pval=0.00e+00
+  CD79A: score=74.06, pval=0.00e+00
+
+Cluster 11:
+  ZFP36L2: score=68.33, pval=0.00e+00
+  CD3E: score=68.13, pval=0.00e+00
+  BTG1: score=67.22, pval=0.00e+00
+  HLA-C: score=66.75, pval=0.00e+00
+  HLA-A: score=66.39, pval=0.00e+00
+  IFITM1: score=64.66, pval=0.00e+00
+  CORO1A: score=62.20, pval=0.00e+00
+  RAC2: score=61.62, pval=0.00e+00
+  IGKV1-5: score=61.51, pval=0.00e+00
+  RPL28: score=59.31, pval=0.00e+00
+
+Cluster 12:
+  MS4A1: score=78.46, pval=0.00e+00
+  HLA-DRA: score=77.74, pval=0.00e+00
+  CD37: score=75.78, pval=0.00e+00
+  CD74: score=75.17, pval=0.00e+00
+  CD79A: score=74.60, pval=0.00e+00
+  HLA-DPB1: score=70.41, pval=0.00e+00
+  HLA-DPA1: score=69.48, pval=0.00e+00
+  HLA-DQB1: score=64.97, pval=0.00e+00
+  HLA-DQA1: score=63.00, pval=0.00e+00
+  RPS23: score=61.69, pval=0.00e+00
+
+Cluster 13:
+  KRT18: score=72.78, pval=0.00e+00
+  SPINT2: score=68.46, pval=0.00e+00
+  XBP1: score=66.82, pval=0.00e+00
+  AZGP1: score=66.23, pval=0.00e+00
+  KRT8: score=63.57, pval=0.00e+00
+  PPDPF: score=61.18, pval=0.00e+00
+  CLDN4: score=61.00, pval=0.00e+00
+  ELF3: score=60.90, pval=0.00e+00
+  KRT19: score=60.10, pval=0.00e+00
+  MLPH: score=58.42, pval=0.00e+00
+
+Cluster 14:
+  CCL5: score=75.42, pval=0.00e+00
+  NKG7: score=70.58, pval=0.00e+00
+  CD8A: score=69.88, pval=0.00e+00
+  HLA-B: score=69.22, pval=0.00e+00
+  SH3BGRL3: score=67.57, pval=0.00e+00
+  CD3E: score=66.25, pval=0.00e+00
+  CCL4: score=64.92, pval=0.00e+00
+  GZMA: score=63.16, pval=0.00e+00
+  CST7: score=60.35, pval=0.00e+00
+  HCST: score=60.30, pval=0.00e+00
+
+Cluster 15:
+  RPLP0: score=69.63, pval=0.00e+00
+  MARCKSL1: score=69.12, pval=0.00e+00
+  GAPDH: score=67.19, pval=0.00e+00
+  MGST1: score=66.86, pval=0.00e+00
+  PFDN2: score=66.67, pval=0.00e+00
+  CD24: score=65.86, pval=0.00e+00
+  TPI1: score=65.56, pval=0.00e+00
+  UQCRH: score=65.55, pval=0.00e+00
+  LDHB: score=65.44, pval=0.00e+00
+  RPS12: score=61.97, pval=0.00e+00
+
+Cluster 16:
+  COX6C: score=76.22, pval=0.00e+00
+  SLC39A6: score=75.16, pval=0.00e+00
+  DHRS2: score=73.73, pval=0.00e+00
+  TSPAN13: score=73.27, pval=0.00e+00
+  H2AFJ: score=72.90, pval=0.00e+00
+  STARD10: score=72.75, pval=0.00e+00
+  XBP1: score=71.96, pval=0.00e+00
+  AGR3: score=71.42, pval=0.00e+00
+  MAGED2: score=71.25, pval=0.00e+00
+  KRT19: score=71.03, pval=0.00e+00
+
+Cluster 17:
+  ANKRD30A: score=75.13, pval=0.00e+00
+  ESR1: score=73.99, pval=0.00e+00
+  MIF: score=72.41, pval=0.00e+00
+  MGP: score=71.96, pval=0.00e+00
+  GLUL: score=71.89, pval=0.00e+00
+  ADIRF: score=71.79, pval=0.00e+00
+  MUC1: score=71.37, pval=0.00e+00
+  RP11-206M11.7: score=71.00, pval=0.00e+00
+  SRP9: score=69.50, pval=0.00e+00
+  CYB5A: score=69.00, pval=0.00e+00
+
+Cluster 18:
+  C1QA: score=78.59, pval=0.00e+00
+  C1QB: score=78.53, pval=0.00e+00
+  MS4A6A: score=77.71, pval=0.00e+00
+  C1QC: score=77.65, pval=0.00e+00
+  FTL: score=77.43, pval=0.00e+00
+  AIF1: score=77.09, pval=0.00e+00
+  MS4A7: score=76.44, pval=0.00e+00
+  CD68: score=76.35, pval=0.00e+00
+  TYROBP: score=76.00, pval=0.00e+00
+  CTSB: score=75.90, pval=0.00e+00
+
+Cluster 19:
+  RPS27A: score=75.80, pval=0.00e+00
+  TMEM123: score=71.64, pval=0.00e+00
+  SAA1: score=70.70, pval=0.00e+00
+  RARRES1: score=70.58, pval=0.00e+00
+  CALML5: score=70.18, pval=0.00e+00
+  EPCAM: score=69.78, pval=0.00e+00
+  RPS20: score=69.51, pval=0.00e+00
+  RPS17: score=69.11, pval=0.00e+00
+  RPS16: score=67.45, pval=0.00e+00
+  MGST1: score=67.42, pval=0.00e+00
+
+Cluster 20:
+  KRT15: score=67.01, pval=0.00e+00
+  SFRP1: score=63.03, pval=0.00e+00
+  CCL28: score=62.72, pval=0.00e+00
+  RPL12: score=62.01, pval=0.00e+00
+  TACSTD2: score=61.88, pval=0.00e+00
+  SLPI: score=61.57, pval=0.00e+00
+  LTF: score=61.46, pval=0.00e+00
+  NDRG2: score=61.43, pval=0.00e+00
+  CLDN4: score=60.84, pval=0.00e+00
+  CRYAB: score=60.78, pval=0.00e+00
+
+Cluster 21:
+  AZGP1: score=70.91, pval=0.00e+00
+  AGR3: score=69.63, pval=0.00e+00
+  AGR2: score=67.79, pval=0.00e+00
+  PRSS23: score=67.51, pval=0.00e+00
+  FXYD3: score=67.28, pval=0.00e+00
+  ANKRD30A: score=67.18, pval=0.00e+00
+  TFPI2: score=66.43, pval=0.00e+00
+  CLDN4: score=66.26, pval=0.00e+00
+  PHGR1: score=66.13, pval=0.00e+00
+  XBP1: score=66.06, pval=0.00e+00
+
+Cluster 22:
+  S100A8: score=58.08, pval=0.00e+00
+  S100A9: score=57.90, pval=0.00e+00
+  CSTB: score=56.15, pval=0.00e+00
+  S100A6: score=55.44, pval=0.00e+00
+  S100P: score=54.75, pval=0.00e+00
+  RPS17: score=54.29, pval=0.00e+00
+  KRT17: score=54.26, pval=0.00e+00
+  S100A16: score=53.83, pval=0.00e+00
+  S100A14: score=53.03, pval=0.00e+00
+  S100A7: score=51.89, pval=0.00e+00
+
+Cluster 23:
+  KRT14: score=52.82, pval=0.00e+00
+  TAGLN: score=50.55, pval=0.00e+00
+  KRT17: score=50.48, pval=0.00e+00
+  CSRP1: score=50.08, pval=0.00e+00
+  MT1X: score=49.99, pval=0.00e+00
+  KRT5: score=49.99, pval=0.00e+00
+  DST: score=49.80, pval=0.00e+00
+  C2orf40: score=48.64, pval=0.00e+00
+  MYLK: score=48.18, pval=0.00e+00
+  ACTA2: score=48.14, pval=0.00e+00
+
+Cluster 24:
+  STMN1: score=51.41, pval=0.00e+00
+  HMGB2: score=50.96, pval=0.00e+00
+  TUBB: score=49.59, pval=0.00e+00
+  TUBA1B: score=49.03, pval=0.00e+00
+  HMGN2: score=48.85, pval=0.00e+00
+  HMGB1: score=48.42, pval=0.00e+00
+  H2AFZ: score=46.25, pval=0.00e+00
+  MKI67: score=45.71, pval=0.00e+00
+  PFN1: score=44.65, pval=0.00e+00
+  CORO1A: score=42.82, pval=0.00e+00
+
+Cluster 25:
+  MIEN1: score=52.10, pval=0.00e+00
+  ERBB2: score=48.84, pval=0.00e+00
+  GRB7: score=48.15, pval=0.00e+00
+  STARD3: score=45.69, pval=0.00e+00
+  NQO1: score=45.24, pval=0.00e+00
+  KRT8: score=43.76, pval=0.00e+00
+  MIF: score=43.36, pval=0.00e+00
+  MAL2: score=42.88, pval=0.00e+00
+  NDUFB9: score=42.79, pval=0.00e+00
+  KRT18: score=42.14, pval=0.00e+00
+
+Cluster 26:
+  LGALS1: score=50.88, pval=0.00e+00
+  RPL22L1: score=49.22, pval=0.00e+00
+  VIM: score=47.71, pval=0.00e+00
+  GAPDH: score=46.09, pval=0.00e+00
+  PFN2: score=45.87, pval=0.00e+00
+  TPM4: score=44.32, pval=0.00e+00
+  S100A6: score=43.75, pval=0.00e+00
+  PGAM1: score=42.81, pval=0.00e+00
+  ASPH: score=42.30, pval=0.00e+00
+  TPM2: score=42.12, pval=0.00e+00
+
+Cluster 27:
+  SCGB1B2P: score=48.73, pval=0.00e+00
+  DBI: score=47.90, pval=0.00e+00
+  MUCL1: score=46.66, pval=0.00e+00
+  TXN: score=44.26, pval=0.00e+00
+  RPL13A: score=43.34, pval=0.00e+00
+  KRT7: score=42.36, pval=0.00e+00
+  NUPR1: score=41.85, pval=0.00e+00
+  GGCT: score=41.05, pval=0.00e+00
+  SCGB2B2: score=40.90, pval=0.00e+00
+  CALML5: score=40.66, pval=0.00e+00
+
+Cluster 28:
+  JCHAIN: score=29.13, pval=3.84e-182
+  PLAC8: score=29.11, pval=4.08e-182
+  GZMB: score=28.88, pval=2.07e-179
+  SEC61B: score=28.44, pval=4.72e-174
+  IRF7: score=28.12, pval=3.47e-170
+  IRF8: score=27.54, pval=2.36e-163
+  LILRA4: score=27.33, pval=7.42e-161
+  GPR183: score=26.91, pval=5.36e-156
+  ALOX5AP: score=25.56, pval=1.32e-140
+  ITM2C: score=25.47, pval=1.30e-139
+
